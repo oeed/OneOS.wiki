@@ -1,4 +1,3 @@
-
 ## Overview
 
 OneOS has an API that is automatically loaded in to every program when being run as a OneOS program. It allows you to do things such as change the title bar colours, access the global file system, close the program and shutdown the computer (which is sandboxed by default).
@@ -47,7 +46,7 @@ Each function/variable has it's own section below.
 
 Changes the background colour of the tool (menu/active programs) bar. Place this at the very top of your program.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.ToolBarColour = colours.grey
@@ -59,7 +58,7 @@ Useage:
 
 Changes the text colour of the tool (menu/active programs) bar. Place this at the very top of your program.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.ToolBarTextColour = colours.white
@@ -71,7 +70,7 @@ Useage:
 
 Opens the file or shortcut at a given path in the default editor/viewer. If the path is a program the program will be launched. There is an optional second parameter which allows you to pass arguments (as a table) if the file is a program.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.OpenFile('/License')
@@ -83,7 +82,7 @@ Useage:
 
 A general library of helper functions, these are heavily used by OneOS. A few of the functions are implimented natively in the OneOS API.
 
-Useage:
+Usage:
 
 Open */System/API/Helpers.lua* to view the available functions.
 		
@@ -98,7 +97,7 @@ Current settings:
 - DesktopColour (colour)
 - UseAnimations (boolean)
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.Settings.SetValue('DesktopColour', colours.red)
@@ -113,7 +112,7 @@ Open */System/API/Settings.lua* for more information.
 
 Returns the version of OneOS (e.g. v1.0.0).
 
-Useage:
+Usage:
 
 	if OneOS then
 		print(OneOS.Version)
@@ -125,7 +124,7 @@ Useage:
 
 Reboots the computer. If there are programs open the are refusing to close a window will ask the user if they want to continue.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.Reboot()
@@ -137,7 +136,7 @@ Useage:
 
 Shuts the computer down. If there are programs open the are refusing to close a window will ask the user if they want to continue.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.Shutdown()
@@ -147,7 +146,7 @@ Useage:
 
 A global clipboard API. The clipboard data IS shared amongst other programs allowing the user to copy data between programs.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.Clipboard.Empty()
@@ -166,7 +165,7 @@ Open */System/API/Clipboard.lua* for more information.
 
 Allows you to access the global file system. Acts identically to normal fs API.
 
-Useage:
+Usage:
 
 	if OneOS then
 		_fs = OneOS.FS
@@ -187,7 +186,7 @@ If all your files are in the global file system then place this at the top of yo
 
 A global version of os.run. If you need to use os.run on a global file, this is for you. Otherwise just use os.run.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.OSRun(getfenv(), '/System/main.lua')
@@ -200,7 +199,7 @@ Useage:
 
 A global version of the shell API. If you need to use shell on a global file, this is for you. Otherwise just use shell.
 
-Useage:
+Usage:
 
 	if OneOS then
 		shell.run('clear')
@@ -211,7 +210,7 @@ Useage:
 
 Returns the global path of your program.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.ProgramLocation
@@ -246,7 +245,7 @@ If all your files are in the global file system then place this at the top of yo
 
 Closes your program, will not call CanClose.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.Close()
@@ -258,7 +257,7 @@ Useage:
 
 Runs a program at the given path. Allows you to pass arguments as extra parameters
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.Run('/exampleprogram', 'arg1', 'arg2')
@@ -272,7 +271,7 @@ Useage:
 
 A global version of os.loadAPI. If you need to use os.loadAPI on a global file, this is for you. Otherwise just use os.loadAPI.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.LoadAPI('/System/API/Drawing.lua')
@@ -286,7 +285,7 @@ Useage:
 
 A global version of loadfile. If you need to use loadfile on a global file, this is for you. Otherwise just use loadfile.
 
-Useage:
+Usage:
 
 	if OneOS then
 		OneOS.LoadAPI('/System/API/Drawing.lua')
@@ -299,7 +298,7 @@ Useage:
 
 A global version of the io API. If you need to use io on a global file, this is for you. Otherwise just use io.
 
-Useage:
+Usage:
 
 	if OneOS then
 		local f = OneOS.IO.open('/myfile', "r")
