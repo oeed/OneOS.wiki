@@ -1,5 +1,3 @@
-# OneOS API Documentation
-
 
 ## Overview
 
