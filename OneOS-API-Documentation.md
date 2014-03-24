@@ -316,3 +316,28 @@ If all your files are global use this:
 	
 *Programs that use this: LuaIDE, Sketch, Shell*
 	
+
+### RequestRunAtStartup
+
+Asks the user if they'd like to run your program at startup. This is run asynchronously, you will not know when what the click. They can select 'Never Ask', so they will not always see the window.
+
+Usage:
+
+	if OneOS then
+		OneOS.RequestRunAtStartup()
+	end
+	
+*Programs that use this: Ultimate Door Lock
+
+
+### DoesRunAtStartup
+
+Returns true if your program will run at startup.
+
+Usage:
+
+	if OneOS and OneOS.DoesRunAtStartup() then
+	        --Runs at startup
+	end
+	
+*Programs that use this: Ultimate Door Lock
