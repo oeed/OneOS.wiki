@@ -292,7 +292,7 @@ A global version of loadfile. If you need to use loadfile on a global file, this
 Usage:
 
 	if OneOS then
-		OneOS.LoadAPI('/System/API/Drawing.lua')
+		OneOS.LoadFile('/System/API/Drawing.lua')
 	end
 	
 *Programs that use this: LuaIDE, Shell, Unpackager & more*
